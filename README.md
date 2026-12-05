@@ -96,7 +96,6 @@ Backend Developer and Software Engineer with **5+ years of experience** designin
 
 - **Diploma of Associate Engineering (DAE) in Information Technology** — Sindh Board of Technical Education, Karachi *(2024)*
 - **ACCP PRIME: Certified Computer Professional** — Aptech Learning, Karachi *(2022)*
-- **Matriculation: Computer Science** — Javed Bahria Model School, Karachi *(2020)*
 
 ---
 
