@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Muhammad Omer 👋
+# Muhammad Omer
 
-### Backend Developer • Software Engineer • Systems Architect
+### Backend Developer | Software Engineer | Systems Architect
 
-📍 **Karachi, Pakistan** &nbsp;|&nbsp; 💼 **5+ Years Experience** &nbsp;|&nbsp; 🛡️ **Banking-Grade & Enterprise Systems**
+**Karachi, Pakistan** &nbsp;|&nbsp; **5+ Years Experience** &nbsp;|&nbsp; **Enterprise & Banking Systems**
 
 [![Email](https://img.shields.io/badge/Email-omerktk.connect%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omerktk.connect@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-omerktk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omerktk)
@@ -14,20 +14,20 @@
 
 ---
 
-## 👨‍💻 About Me
+## Executive Summary
 
-I am a **Backend Developer & Software Engineer** specializing in secure, high-availability enterprise applications using **C#, ASP.NET Core, and Microsoft SQL Server**, alongside **Python/Flask** automation and AI integrations.
+Backend Developer and Software Engineer with **5+ years of experience** designing, securing, and operating high-availability enterprise systems using **C#, ASP.NET Core, and Microsoft SQL Server**, alongside **Python/Flask** automation and AI integrations.
 
-### 📊 Production Impact & Highlights
-- 🏦 Engineered central backend infrastructure across **200+ banking branches** maintaining **99.9% uptime** under **State Bank of Pakistan (SBP)** information security & **OWASP Top 10** compliance.
-- 🖥️ Architected microservices and RESTful APIs powering **250+ enterprise kiosk terminals** and **500+ Queue Management System (QMS)** units nationwide.
-- ⚡ Built real-time hardware & telemetry orchestration using **WebSockets**, **MQTT**, **Webhooks**, and background services (ticketing, token printers, counter tablets, digital signage).
-- 🔐 Implemented banking-grade security: **JWT**, **OAuth 2.0**, **RBAC**, **2FA**, **FQDN hardening**, and **payload encryption**.
-- 🤝 Delivered enterprise systems for organizations including **Meezan Bank**, **Allied Bank**, **Mobilink Bank**, **DP World**, **PTCL / Ufone**, **KFC**, **Philip Morris**, **Molty Foam**, and **Getz Pharma**.
+### Key Production Highlights
+- Engineered central backend infrastructure across **200+ banking branches** sustaining **99.9% uptime** in compliance with **State Bank of Pakistan (SBP)** information security standards and **OWASP Top 10** guidelines.
+- Architected microservices and RESTful APIs powering **250+ enterprise kiosk terminals** and **500+ Queue Management System (QMS)** units nationwide.
+- Built real-time hardware and telemetry orchestration using **WebSockets**, **MQTT**, **Webhooks**, and background services for ticketing, token printers, counter tablets, and digital signage.
+- Implemented banking-grade security controls including **JWT**, **OAuth 2.0**, **RBAC**, **2FA**, **FQDN hardening**, and **payload encryption**.
+- Delivered production enterprise solutions for **Meezan Bank**, **Allied Bank**, **Mobilink Bank**, **DP World**, **PTCL / Ufone**, **KFC**, **Philip Morris**, **Molty Foam**, and **Getz Pharma**.
 
 ---
 
-## 🛠️ Technical Stack & Core Competencies
+## Technical Stack & Core Competencies
 
 ### Languages & Frameworks
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
@@ -60,39 +60,39 @@ I am a **Backend Developer & Software Engineer** specializing in secure, high-av
 ![OpenAI](https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white)
 ![Ollama](https://img.shields.io/badge/Ollama%20%2F%20Local%20AI-111827?style=flat-square)
 
-- **Deployment & Ops:** IIS Deployment, cPanel / Plesk, CI/CD, FTP, Cloudflare Tunnel, Production Troubleshooting, Secure Remote API Connectivity
+- **Deployment & Operations:** IIS Deployment, cPanel / Plesk, CI/CD, FTP, Cloudflare Tunnel, Production Troubleshooting, Secure Remote API Connectivity
 - **Artificial Intelligence:** Google Gemini API (Chat & Image), OpenAI API, Ollama, ComfyUI, Qwen-Image, CodeGemma, Local Model Deployment
 
 ---
 
-## 🚀 Featured Open-Source Projects
+## Featured Open-Source Projects
 
 | Project | Stack | Description |
 |---|---|---|
-| [**jarvis-voice-orchestrator**](https://github.com/omerktk/jarvis-voice-orchestrator) | `Python` `Flask` `Gemini` `Discord` `Edge-TTS` | Voice-first AI & remote PC/DevOps orchestrator with two-step safety confirmation, persistent memory, daily Markdown task logs, and Cloudflare Tunnel support. |
-| [**win-ssl-cert-manager**](https://github.com/omerktk/win-ssl-cert-manager) | `PowerShell` `Batch` `PKI` `IIS` | Zero-dependency Windows tool to generate CA-signed self-signed SSL certificates (`.pfx` + Root CA `.cer`), manage a local cert library, and install/inspect IIS certificates. |
+| [**jarvis-voice-orchestrator**](https://github.com/omerktk/jarvis-voice-orchestrator) | `Python` `Flask` `Gemini` `Discord` `Edge-TTS` | Voice-first AI and remote PC/DevOps orchestrator with two-step safety confirmation, persistent memory, daily Markdown task logs, and Cloudflare Tunnel support. |
+| [**win-ssl-cert-manager**](https://github.com/omerktk/win-ssl-cert-manager) | `PowerShell` `Batch` `PKI` `IIS` | Zero-dependency Windows utility to generate CA-signed self-signed SSL certificates (`.pfx` + Root CA `.cer`), manage a local certificate library, and install/inspect IIS certificates. |
 | [**honda-cd70-physics-simulator**](https://github.com/omerktk/honda-cd70-physics-simulator) | `JavaScript` `HTML5 Canvas` `CSS3` | Interactive zero-dependency 72cc 4-stroke motorcycle physics, thermodynamics, oil viscosity, drum brake load transfer, and suspension ODE simulator. |
-| [**pakistan-tech-awards-data**](https://github.com/omerktk/pakistan-tech-awards-data) | `HTML5` `DataTables` `Bootstrap 5` `WebP` | Static explorer for public Pakistan Tech Awards data with search, category/rank filters, and compressed WebP thumbnails. ([Live Demo](https://omerktk.github.io/pakistan-tech-awards-data/)) |
-| [**video-frame-extractor**](https://github.com/omerktk/video-frame-extractor) | `Python` `Flask` `HTML` | Flask web application to upload videos, extract frames, and browse them in a clean gallery. |
+| [**pakistan-tech-awards-data**](https://github.com/omerktk/pakistan-tech-awards-data) | `HTML5` `DataTables` `Bootstrap 5` `WebP` | Static explorer for public Pakistan Tech Awards data with search, category/rank filters, and compressed WebP thumbnails ([Live Demo](https://omerktk.github.io/pakistan-tech-awards-data/)). |
+| [**video-frame-extractor**](https://github.com/omerktk/video-frame-extractor) | `Python` `Flask` `HTML` | Flask web application to upload videos, extract frames, and inspect them in a gallery. |
 
 ---
 
-## 💼 Experience
+## Professional Experience
 
 - **Software Engineer** — *MATTS Technologies, Karachi* *(Aug 2024 – Present)*
-  Enterprise ASP.NET Core / C# / MS SQL Server microservices, banking & QMS backends (Meezan Bank, DP World Karachi, Allied Bank, Philip Morris, Molty Foam, Getz Pharma), JWT/RBAC/payload security, project leadership.
+  Enterprise ASP.NET Core / C# / MS SQL Server microservices, banking and QMS backends (Meezan Bank, DP World Karachi, Allied Bank, Philip Morris, Molty Foam, Getz Pharma), JWT/RBAC/payload security, and project leadership.
 - **Project Manager & Developer (Remote)** — *Zofa Softwares, Karachi* *(Sep 2022 – Jul 2024)*
-  End-to-end custom enterprise web apps, technical specifications, server/domain/SSL management on cPanel/Plesk.
+  End-to-end custom enterprise web applications, technical specifications, and server, domain, and SSL administration on cPanel/Plesk.
 - **Web Developer (Part-Time)** — *Divwide Solutions, Karachi* *(Oct 2022 – Jun 2023)*
-  PHP & ASP.NET backend modules, third-party payment gateways, normalized SQL schemas.
+  PHP and ASP.NET backend modules, third-party payment gateway integrations, and normalized relational SQL schemas.
 - **Junior System Administrator** — *GRS Construction, Karachi* *(Jul 2022 – Sep 2022)*
-  System administration and ERP development.
+  System administration and ERP module development.
 - **Web Developer** — *SOFT DIGITAL WORLD, Karachi* *(Jan 2021 – Jun 2022)*
-  Responsive websites and custom ASP.NET / SQL CMS portals.
+  Responsive web applications and custom ASP.NET / SQL CMS portals.
 
 ---
 
-## 🎓 Education & Certifications
+## Education & Certifications
 
 - **Diploma of Associate Engineering (DAE) in Information Technology** — Sindh Board of Technical Education, Karachi *(2024)*
 - **ACCP PRIME: Certified Computer Professional** — Aptech Learning, Karachi *(2022)*
@@ -101,5 +101,5 @@ I am a **Backend Developer & Software Engineer** specializing in secure, high-av
 ---
 
 <div align="center">
-📫 Reach me at <a href="mailto:omerktk.connect@gmail.com">omerktk.connect@gmail.com</a>
+Contact: <a href="mailto:omerktk.connect@gmail.com">omerktk.connect@gmail.com</a>
 </div>
