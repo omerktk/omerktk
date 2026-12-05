@@ -8,7 +8,6 @@
 
 [![Email](https://img.shields.io/badge/Email-omerktk.connect%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omerktk.connect@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-omerktk-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omerktk)
-[![Followers](https://img.shields.io/github/followers/omerktk?style=for-the-badge&color=0969da)](https://github.com/omerktk?tab=followers)
 
 </div>
 
